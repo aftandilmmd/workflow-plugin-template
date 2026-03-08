@@ -5,16 +5,13 @@ A starter template for creating [Laravel Workflow Automation](https://github.com
 ## Quick Start
 
 1. Click **"Use this template"** on GitHub to create your own repository
-2. Find and replace these placeholders across all files:
+2. Run the configure script to replace all placeholders:
 
-| Placeholder | Replace With | Example |
-|-------------|-------------|---------|
-| `vendor-name` | Your Composer vendor | `acme` |
-| `workflow-plugin-name` | Your package name | `workflow-slack` |
-| `VendorName` | Your PHP namespace vendor | `Acme` |
-| `WorkflowPluginName` | Your PHP namespace package | `WorkflowSlack` |
-| `My Plugin` / `My Action` | Your plugin/node names | `Slack Integration` |
-| `my_action` / `my_trigger` | Your node keys | `slack_send_message` |
+```bash
+php configure.php
+```
+
+It will ask you for your vendor name, plugin name, namespace, etc. and update all files automatically.
 
 3. Run `composer install`
 4. Build your nodes in `src/Nodes/`
@@ -85,6 +82,10 @@ Implement `CredentialTypeInterface` to add a credential type to the vault. Users
 ```
 
 Tests use Orchestra Testbench with SQLite in-memory, matching the main package's test setup.
+
+## Author
+
+Aftandil MMD (aftandil.mmd[at]gmail[dot]com)
 
 ## License
 
